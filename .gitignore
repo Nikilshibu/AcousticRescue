@@ -1,0 +1,19 @@
+# Model weights 
+*.pt 
+*.pth 
+*.onnx 
+checkpoints/ 
+models/ 
+# Python 
+__pycache__/ 
+*.pyc 
+.env 
+venv/ 
+# Data 
+*.wav 
+*.mp3 
+data/ 
+# Coverage 
+.coverage 
+htmlcov/ 
+*.pt 
